@@ -6,7 +6,7 @@ I used a pocket that shipped as an Ubuntu pocket - GPD claim the firmware is dif
 
 It's based on Hans de Goede's pocket kernel at https://github.com/jwrdegoede/linux-sunxi
 
-It supports suspend/hibernate, fast charging form USB-C to USB-A cables as well as native USB-C, and temperature controlled fan speeds. 
+It supports suspend/hibernate, fast charging form USB-C to USB-A cables as well as native USB-C, and temperature controlled fan speeds. (And all the things Hans has already fixed like bluetooth, special keys, backlights and the baroque power management, &c.)
 
 It contains some gross hacks.
 
